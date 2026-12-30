@@ -5,8 +5,8 @@
 # Car Performance Database
 
 <!-- BADGES:START -->
-![Next.js 16.3.5](https://img.shields.io/badge/Next.js-16.3.5-black?style=flat-square&logo=nextdotjs)
-![React 19.2.4](https://img.shields.io/badge/React-19.2.4-61dafb?style=flat-square&logo=react)
+![Next.js 16.5.3](https://img.shields.io/badge/Next.js-16.5.3-black?style=flat-square&logo=nextdotjs)
+![React 19.3.1](https://img.shields.io/badge/React-19.3.1-61dafb?style=flat-square&logo=react)
 ![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript)
 [![Licence GPL-3.0-or-later](https://img.shields.io/badge/licence-GPL--3.0--or--later-blue?style=flat-square)](LICENSE.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
